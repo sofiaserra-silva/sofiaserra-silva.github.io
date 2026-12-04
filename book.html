@@ -283,6 +283,16 @@ dl.facts dd{margin:0}
   .bk-author{grid-template-columns:minmax(0,1fr)}
   .bk-photo{width:6.5rem;height:6.5rem}
 }
+.bk-event{margin:clamp(2rem,5vw,3.5rem) 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:1.25rem clamp(1.25rem,3vw,2.5rem);align-items:center;
+  background:var(--surface);border:2px solid var(--edge);border-radius:4px;box-shadow:8px 8px 0 var(--band);padding:clamp(1.25rem,3vw,2rem)}
+.bk-event .date{font-family:var(--disp);font-weight:900;text-transform:uppercase;line-height:.9;text-align:center;background:var(--band);color:var(--band-ink);padding:.9rem 1.2rem;border-radius:3px}
+.bk-event .date .d{display:block;font-size:clamp(3rem,7vw,4.5rem)}
+.bk-event .date .m{display:block;font-size:1.35rem;letter-spacing:.06em;margin-top:.15rem}
+.bk-event .date .t{display:block;font-size:.95rem;letter-spacing:.04em;margin-top:.5rem}
+.bk-event h2{font-family:var(--disp);font-weight:800;font-size:clamp(1.4rem,3vw,1.9rem);line-height:1.1;margin:.2rem 0 .5rem}
+.bk-event p{margin:0 0 .35rem}
+.bk-event .bk-btn{margin-top:.75rem}
+@media (max-width:640px){.bk-event{grid-template-columns:1fr}.bk-event .date{justify-self:start}}
 </style>
 </head>
 <body>
@@ -308,10 +318,20 @@ dl.facts dd{margin:0}
           <dt>Also</dt><dd>E-book already available</dd>
         </dl>
         <div class="bk-cta">
-          <a class="bk-btn" href="https://global.oup.com/academic/product/open-parliaments-9780198979159">Pre-order from OUP</a>
+          <a class="bk-btn" href="https://global.oup.com/academic/product/open-parliaments-9780198979159">Pre-order the hardback</a>
           <a class="bk-btn alt" href="#chapters">Explore the chapters &rarr;</a>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="bk-event" aria-labelledby="ev-h">
+    <div class="date" aria-hidden="true"><span class="d">25</span><span class="m">Feb 2027</span><span class="t">12:00–14:00</span></div>
+    <div>
+      <p class="kicker">Book launch · Thursday seminar</p>
+      <h2 id="ev-h">Presenting <em>Open Parliaments</em> in Brussels</h2>
+      <p>Thursday 25 February 2027, 12:00–14:00, at the Brussels Institute for Advanced Studies (BrIAS), Boulevard Général Jacques 210, 1050 Ixelles. Sofia Serra-Silva presents the book, followed by a lecture by Oscar Mazzoleni (University of Lausanne).</p>
+      <a class="bk-btn alt" href="https://brias.be/event/thursday-seminar-book-launch-open-parliaments-the-reality-of-public-engagement-in-european-democracies-oscar-mazzoleni/">Event details and registration &rarr;</a>
     </div>
   </section>
 
@@ -350,14 +370,14 @@ dl.facts dd{margin:0}
 
 <section class="bk-order" aria-labelledby="order-h">
   <div class="wrap">
-    <h2 id="order-h">Ready for pre-order.</h2>
+    <h2 id="order-h">E-book available now. Hardback on pre-order.</h2>
     <div>
-      <p><em>Open Parliaments</em> is published by Oxford University Press as a hardback. An e-book is available through your preferred e-book provider.</p>
+      <p><em>Open Parliaments</em> is published by Oxford University Press. The e-book is available now through your preferred e-book provider, and the hardback is available to pre-order.</p>
       <span class="meta">£110.00 · 304 pages · 234 × 156 mm · ISBN 9780198979159 · hardback 24 December 2026 · e-book already available</span>
     </div>
     <div class="btns">
       <span class="script">Order from the publisher</span>
-      <a class="bk-btn band" href="https://global.oup.com/academic/product/open-parliaments-9780198979159">Pre-order at OUP</a>
+      <a class="bk-btn band" href="https://global.oup.com/academic/product/open-parliaments-9780198979159">Pre-order the hardback</a>
     </div>
   </div>
 </section>
